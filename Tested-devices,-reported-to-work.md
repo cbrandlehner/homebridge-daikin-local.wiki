@@ -1,24 +1,22 @@
 # The author of this plugin does not have access to most of the devices and can not test the plugin with most device types.
 # Please be so kind to update this list in case you were able to connect the plugin with your Daikin device:
 
-## Daikin Default, No UUID required
+### Daikin Default, No UUID required
+Daikin BRP069B41, Model: 0AB9, Firmware: 1.2.54, HTTP connection
+Daikin BRP069A41, Model: 0ABB, Firmware: 3.3.9, HTTP connection
+
+### Daikin Default, UUID required
 
 
-## Daikin Default, UUID required
+### Daikin Skyfi, no UUID required
 
 
-## Daikin Skyfi, no UUID required
-
-
-## Daikin Skyfi, UUID required
+### Daikin Skyfi, UUID required
 
 
 
 
-## OLD list of supported devices with no details available
-Daikin BRP069A41, Model: 0ABB, Firmware: 3.3.6
-
-Daikin BRP069B41, Model: 0AB9, Firmware: 1.2.51
+### OLD list of supported devices with no details available
 
 Daikin BRP069B45, Model: 0000, Firmware: 1.2.51
 
