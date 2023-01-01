@@ -3,6 +3,7 @@ Please be so kind to update this list in case you were able to connect the plugi
 
 ### Daikin Default, No UUID required
 Daikin BRP069B41, Model: 0AB9, Firmware: 1.2.54, HTTP connection
+
 Daikin BRP069A41, Model: 0ABB, Firmware: 3.3.9, HTTP connection
 
 ### Daikin Default, UUID required
