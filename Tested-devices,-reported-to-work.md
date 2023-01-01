@@ -6,6 +6,8 @@ Daikin BRP069B41, Model: 0AB9, Firmware: 1.2.54, HTTP connection
 
 Daikin BRP069A41, Model: 0ABB, Firmware: 3.3.9, HTTP connection
 
+Daikin BRP069B45, Model: 0000, Firmware: 1.2.54, HTTP connection
+
 ### Daikin Default, UUID required
 
 
@@ -18,8 +20,6 @@ Daikin BRP069A41, Model: 0ABB, Firmware: 3.3.9, HTTP connection
 
 
 ### OLD list of supported devices with no details available
-
-Daikin BRP069B45, Model: 0000, Firmware: 1.2.51
 
 Daikin BRP072C42, Model: 0000, Firmware: 1.13.7 (requires https and token)
 
