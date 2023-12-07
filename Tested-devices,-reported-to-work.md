@@ -21,6 +21,7 @@ Daikin BRP069B45, Model: 0000, Firmware: 1.2.54, HTTP connection
 
 ### OLD list of supported devices with no details available
 
+Daikin BRP072C42, Model: 0000, Firmware: 1.16.0 (requires https, token and OpenSSL3 support ticked)
 Daikin BRP072C42, Model: 0000, Firmware: 1.13.7 (requires https and token)
 
 Daikin Emura BRP072A43, model 10C8, firmware 2.9
