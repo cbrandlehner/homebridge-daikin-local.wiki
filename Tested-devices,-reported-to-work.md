@@ -2,6 +2,9 @@ The author of this plugin does not have access to most of the devices and can no
 Please be so kind to update this list in case you were able to connect the plugin with your Daikin device:
 
 ### Daikin Default, No UUID required
+
+Daikin BRP069B41, Model 0000, Firmware: 3.2.302, HTTP connection
+
 Daikin BRP069B41, Model: 0AB9, Firmware: 1.2.54, HTTP connection
 
 Daikin BRP069A41, Model: 0ABB, Firmware: 3.3.9, HTTP connection
